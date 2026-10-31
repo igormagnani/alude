@@ -13,6 +13,13 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+  async rewrites() {
+    // orçamento por link: página estática em public/orcamento/<token>/index.html
+    return [{ source: "/orcamento/:token", destination: "/orcamento/:token/index.html" }];
+  },
+  async headers() {
+    return [{ source: "/orcamento/:caminho*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] }];
+  },
 };
 
 export default nextConfig;

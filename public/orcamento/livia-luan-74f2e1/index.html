@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base href="/orcamento/livia-luan-74f2e1/">
+<title>Lívia &amp; Luan · Alude</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="description" content="Montei a festa de vocês. Orçamento do Alude para o casamento da Lívia e do Luan.">
+<meta property="og:title" content="Lívia &amp; Luan · Alude">
+<meta property="og:description" content="Montei a festa de vocês. Abre que eu te mostro.">
+<meta property="og:image" content="https://www.aludemusic.com/orcamento/livia-luan-74f2e1/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://www.aludemusic.com/orcamento/livia-luan-74f2e1">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B0C12">
+<link rel="icon" href="img/icon-cor.png">
+<style>
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+body{margin:0}
+img{max-width:100%}
+[hidden]{display:none!important}
+.wa{display:inline-flex;align-items:center;justify-content:center;margin-top:12px;text-decoration:none}
+</style>
+<style>
+:root{
+  --noite:#0B0C12; --s1:#14151D; --s2:#1C1D28; --linha:rgba(240,230,215,.10);
+  --areia:#F0E6D7; --areia-2:rgba(240,230,215,.72); --areia-3:rgba(240,230,215,.52);
+  --ambar:#F2A412; --logo:#F8A436; --ambar-ink:#1A1206;
+  --ease-out:cubic-bezier(.23,1,.32,1);
+  --r:20px;
+  --col:min(560px, 100vw);
+  --padL:44px; --padR:20px;
+  color-scheme:dark;
+}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--noite)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--noite);-webkit-text-size-adjust:100%}
+body{font:400 17px/1.55 Inter,ui-sans-serif,sans-serif;color:var(--areia);background:var(--noite);min-height:100dvh;overflow-x:hidden}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.nota{position:relative;z-index:3;font-size:12.5px;line-height:1.4;color:var(--areia-3);text-align:center;padding-block:10px 0;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+
+/* luz quente que acompanha a festa */
+.luz{position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(120% 70% at 50% 110%, rgba(242,164,18,.20), rgba(242,164,18,0) 60%);
+  opacity:.35;transform-origin:50% 100%}
+@supports (animation-timeline: scroll()){
+  .luz{animation:esquenta linear both;animation-timeline:scroll(root)}
+  @keyframes esquenta{to{opacity:1;transform:scaleY(1.25)}}
+}
+
+/* topo */
+.topo{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);
+  background:rgba(11,12,18,.78);border-bottom:1px solid var(--linha)}
+.topo-in{width:var(--col);max-width:100%;margin:0 auto;display:flex;align-items:center;gap:12px;padding-block:12px;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.avatar{width:44px;height:44px;border-radius:50%;background:#16120A;display:grid;place-items:center;flex:none;
+  box-shadow:inset 0 0 0 1px rgba(248,164,54,.35)}
+.avatar img{width:28px}
+.quem b{display:block;font:400 17px/1.1 "Archivo Black",sans-serif;letter-spacing:.01em}
+.quem span{font-size:13px;color:var(--areia-3)}
+.quem span i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#7BD88F;margin-right:6px;vertical-align:1px}
+.som-topo{margin-left:auto;font-size:12.5px;color:var(--areia-3);opacity:0;transition:opacity .3s var(--ease-out)}
+.som-topo.on{opacity:1}
+
+/* fio da conversa: as 3 linhas do logo */
+.conversa{position:relative;z-index:1;width:var(--col);max-width:100%;margin:0 auto;padding-block:28px 220px;padding-left:max(44px,calc(env(safe-area-inset-left,0px) + 28px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.fio{position:absolute;left:18px;top:28px;bottom:200px;width:12px;display:flex;gap:3px}
+.fio i{flex:1;background:var(--linha);border-radius:2px;position:relative;overflow:hidden}
+.fio i::after{content:"";position:absolute;inset:0;background:var(--logo);transform-origin:top;transform:scaleY(var(--p,0))}
+
+/* mensagens */
+.msg{position:relative;margin:0 0 22px;max-width:100%}
+.msg.eu{display:flex;justify-content:flex-end}
+.bolha{background:var(--s1);border:1px solid var(--linha);border-radius:6px var(--r) var(--r) var(--r);padding:16px 18px;max-width:92%}
+.eu .bolha{background:var(--ambar);color:var(--ambar-ink);border:0;border-radius:var(--r) 6px var(--r) var(--r);font-weight:600}
+.bolha p+p{margin-top:8px}
+.grande{font:400 clamp(26px,7.4vw,34px)/1.08 "Archivo Black",sans-serif;letter-spacing:-.01em}
+.dim{color:var(--areia-2)}
+.hora{display:block;font-size:12px;color:var(--areia-3);margin-top:6px}
+
+/* entrada: digitando, depois a bolha */
+.js .msg .bolha,.js .msg .alvo{opacity:0;transform:translateY(8px);filter:blur(4px)}
+.js .msg.vista .bolha,.js .msg.vista .alvo{opacity:1;transform:none;filter:none;transition:opacity .45s var(--ease-out),transform .45s var(--ease-out),filter .45s var(--ease-out)}
+.digitando{position:absolute;left:0;top:0;display:none;gap:5px;padding:14px 16px;background:var(--s1);border:1px solid var(--linha);border-radius:6px 16px 16px 16px}
+.digitando i{width:7px;height:7px;border-radius:50%;background:var(--areia-3);animation:pulo 1s infinite ease-in-out}
+.digitando i:nth-child(2){animation-delay:.15s}.digitando i:nth-child(3){animation-delay:.3s}
+@keyframes pulo{0%,60%,100%{transform:translateY(0);opacity:.5}30%{transform:translateY(-4px);opacity:1}}
+.msg.escrevendo .digitando{display:flex}
+
+/* lista do que entendi */
+.entendi{list-style:none;margin-top:12px;display:grid;gap:10px}
+.entendi li{display:grid;grid-template-columns:96px 1fr;gap:12px;font-size:15.5px}
+.entendi li b{font-weight:500;color:var(--areia-3);font-size:13.5px;padding-top:2px}
+
+/* resposta rápida */
+.respostas{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin:-6px 0 22px}
+.chip{border:1px solid rgba(242,164,18,.55);color:var(--ambar);border-radius:999px;padding:10px 16px;font-size:15px;font-weight:500;min-height:44px;
+  transition:transform .16s var(--ease-out),background-color .2s var(--ease-out),color .2s var(--ease-out)}
+.chip:active{transform:scale(.97)}
+.chip[aria-pressed="true"]{background:var(--ambar);color:var(--ambar-ink);border-color:var(--ambar)}
+@media (hover:hover) and (pointer:fine){.chip:hover{background:rgba(242,164,18,.10)}.chip[aria-pressed="true"]:hover{background:var(--ambar)}}
+
+/* mídia */
+.midia{padding:6px;max-width:94%}
+.midia .fotos{display:grid;grid-template-columns:1.35fr 1fr;gap:6px}
+.midia img{width:100%;height:100%;object-fit:cover;border-radius:16px;aspect-ratio:4/5}
+.midia .fotos img:last-child{aspect-ratio:auto}
+.midia figcaption{padding:12px 12px 8px}
+
+/* áudio */
+.audio{display:flex;align-items:center;gap:14px;min-width:min(330px,100%)}
+.play{width:52px;height:52px;border-radius:50%;background:var(--ambar);display:grid;place-items:center;flex:none;transition:transform .16s var(--ease-out)}
+.play:active{transform:scale(.95)}
+.play svg{width:20px;height:20px;fill:var(--ambar-ink)}
+.onda{flex:1;display:flex;align-items:center;gap:3px;height:40px}
+.onda i{flex:1;border-radius:2px;background:rgba(240,230,215,.28);transform-origin:center;transition:background-color .2s linear}
+.onda i.tocou{background:var(--logo)}
+.audio small{display:block;font-size:12.5px;color:var(--areia-3);margin-top:4px;font-variant-numeric:tabular-nums}
+
+/* números */
+.numeros{display:grid;grid-template-columns:1fr 1fr;gap:18px 14px;margin-top:14px}
+.numeros div b{display:block;white-space:nowrap;font:400 clamp(26px,7.6vw,38px)/1 "Archivo Black",sans-serif;font-variant-numeric:tabular-nums;color:var(--areia)}
+.numeros div span{font-size:13.5px;color:var(--areia-2)}
+.credito{display:flex;gap:12px;align-items:center;margin-top:16px;padding-top:14px;border-top:1px solid var(--linha)}
+.credito img{width:64px;height:64px;border-radius:12px;object-fit:cover}
+.credito p{font-size:14.5px;color:var(--areia-2)}
+
+/* roteiro */
+.roteiro{padding:20px 18px 8px;max-width:96%}
+.roteiro h3{font:400 22px/1.1 "Archivo Black",sans-serif;margin-bottom:16px}
+.passo{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:12px 0;border-top:1px solid var(--linha)}
+.passo time{font:400 17px/1.3 "Archivo Black",sans-serif;color:var(--logo);font-variant-numeric:tabular-nums}
+.passo b{display:block;font-weight:600}
+.passo span{font-size:14.5px;color:var(--areia-2)}
+.quem-toca{font-style:normal;display:inline-block;margin-top:6px;font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:999px;background:rgba(240,230,215,.08);color:var(--areia)}
+.quem-toca.alude{background:rgba(242,164,18,.16);color:var(--logo)}
+.js .passo{opacity:0;transform:translateY(8px)}
+.js .roteiro.vista .passo{opacity:1;transform:none;transition:opacity .45s var(--ease-out),transform .45s var(--ease-out)}
+.roteiro .rodape{font-size:12.5px;color:var(--areia-3);padding:10px 0 8px}
+
+/* anexo */
+.links{display:grid;gap:8px;margin-top:12px}.links .anexo{margin-top:0}
+.anexo{display:flex;align-items:center;gap:12px;margin-top:12px;padding:12px;border-radius:14px;background:var(--s2);text-decoration:none;color:var(--areia);min-height:44px}
+.anexo svg{width:28px;height:28px;flex:none;stroke:var(--logo)}
+.anexo small{display:block;color:var(--areia-3);font-size:12.5px}
+
+/* preço */
+.preco .valor{font:400 clamp(44px,13vw,60px)/1 "Archivo Black",sans-serif;color:var(--ambar);font-variant-numeric:tabular-nums;margin:10px 0 6px;letter-spacing:-.02em}
+.preco .pix{font-size:14.5px;color:var(--areia-2)}
+.extras{display:grid;gap:8px;justify-content:stretch;margin:-6px 0 22px}
+.extra{display:flex;justify-content:space-between;align-items:center;gap:14px;text-align:left;border:1px solid var(--linha);background:var(--s1);border-radius:16px;padding:14px 16px;min-height:56px;
+  transition:transform .16s var(--ease-out),border-color .2s var(--ease-out),background-color .2s var(--ease-out)}
+.extra:active{transform:scale(.98)}
+.extra b{display:block;font-weight:600;font-size:15.5px}
+.extra small{display:block;color:var(--areia-3);font-size:13px;margin-top:2px}
+.extra em{font-style:normal;font-weight:600;color:var(--logo);white-space:nowrap;font-variant-numeric:tabular-nums}
+.extra[aria-pressed="true"]{border-color:var(--ambar);background:rgba(242,164,18,.10)}
+.extra .marca{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--areia-3);flex:none;display:grid;place-items:center;transition:background-color .2s var(--ease-out),border-color .2s var(--ease-out)}
+.extra[aria-pressed="true"] .marca{background:var(--ambar);border-color:var(--ambar)}
+.extra .marca svg{width:12px;height:12px;stroke:var(--ambar-ink);opacity:0;transition:opacity .2s var(--ease-out)}
+.extra[aria-pressed="true"] .marca svg{opacity:1}
+.extra .txt{flex:1}
+
+.preco .parc{font-size:15.5px;color:var(--areia-2)}
+.preco .parc b{color:var(--areia);font-weight:600;font-variant-numeric:tabular-nums}
+.selo{font-style:normal;display:inline-block;margin-bottom:6px;font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:999px;background:rgba(242,164,18,.16);color:var(--logo)}
+.extra.fixo{cursor:default}.extra.fixo:active{transform:none}
+.extra.fixo em{color:var(--logo);text-align:right;line-height:1.25}
+.extra.fixo em s{display:block;font-size:13px;font-weight:500;color:var(--areia-3)}
+.pagto .extra em{font-size:14.5px;text-align:right;white-space:nowrap;line-height:1.25}.pagto .extra em small{display:block;font-size:12px;font-weight:500;color:var(--areia-3)}
+/* reação na música */
+.bolha{position:relative}
+.reacao{position:absolute;right:14px;bottom:-16px;min-width:34px;height:34px;padding:0 6px;border-radius:999px;background:var(--s2);border:1px solid var(--linha);display:none;place-items:center;font-size:19px;line-height:1}
+.reacao.on{display:grid}
+.emojis{gap:6px;margin-top:6px}
+.chip.emo{font-size:21px;padding:0;width:48px;height:48px;min-height:48px;display:grid;place-items:center;border-color:var(--linha);background:var(--s1)}
+
+/* perfil e o que vem junto */
+.perfil{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:-4px 0 18px;text-align:center}
+.perfil b{display:block;font:400 19px/1.2 "Archivo Black",sans-serif;font-variant-numeric:tabular-nums}
+.perfil span{font-size:12.5px;color:var(--areia-3)}
+.vem{list-style:none;display:grid;gap:14px;margin-top:14px}
+.vem li{display:grid;grid-template-columns:22px 1fr;gap:12px;align-items:start}
+.vem .ck{width:22px;height:22px;border-radius:50%;background:rgba(242,164,18,.16);display:grid;place-items:center;margin-top:2px}
+.vem .ck svg{width:12px;height:12px;stroke:var(--logo)}
+.vem b{display:block;font-weight:600}
+.vem li>span:last-child{font-size:15px;color:var(--areia-2)}
+
+/* perguntas */
+details{border-top:1px solid var(--linha)}
+details:first-of-type{border-top:0}
+summary{list-style:none;cursor:pointer;padding:12px 0;font-weight:600;display:flex;justify-content:space-between;gap:12px;min-height:44px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:9px;height:9px;border-right:2px solid var(--areia-3);border-bottom:2px solid var(--areia-3);transform:rotate(45deg) translateY(-3px);transition:transform .2s var(--ease-out);flex:none}
+details[open] summary::after{transform:rotate(225deg) translateY(-1px)}
+details p{padding:0 0 14px;color:var(--areia-2);font-size:15.5px}
+
+/* barra de resposta fixa */
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:6;padding-block:12px calc(12px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  background:linear-gradient(to top, rgba(11,12,18,.98) 60%, rgba(11,12,18,0));transform:translateY(110%);transition:transform .45s var(--ease-out)}
+.barra.on{transform:none}
+.barra-in{width:min(528px,100%);margin:0 auto;display:flex;align-items:center;gap:10px;background:var(--s2);border:1px solid var(--linha);border-radius:999px;padding:6px 6px 6px 20px}
+.barra-in .tot{flex:1;min-width:0}
+.barra-in .tot small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12px;color:var(--areia-3);line-height:1.2}
+.barra-in .tot b{font:400 20px/1.2 "Archivo Black",sans-serif;font-variant-numeric:tabular-nums}
+.fechar{background:var(--ambar);color:var(--ambar-ink);font-weight:700;border-radius:999px;padding:0 22px;height:48px;white-space:nowrap;transition:transform .16s var(--ease-out)}
+.fechar:active{transform:scale(.97)}
+.fechar[disabled]{opacity:.7;cursor:default}
+
+/* serpentinas do aceite (3 linhas do logo) */
+.festa{position:fixed;inset:0;pointer-events:none;z-index:7;overflow:hidden}
+.festa i{position:absolute;bottom:70px;width:14px;height:34px;display:flex;gap:3px;opacity:0}
+.festa i b{flex:1;border-radius:2px;background:var(--logo)}
+
+.capa{position:relative;border-radius:24px;overflow:hidden;margin:0 0 18px -24px;max-width:calc(100% + 24px);aspect-ratio:9/13.5;background:#120E08}
+.capa video,.capa img.poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.capa .logo{width:min(64%,300px);height:auto;margin-bottom:10px;filter:drop-shadow(0 2px 14px rgba(0,0,0,.5))}
+.capa::after{content:"";position:absolute;inset:0;background:linear-gradient(to top, rgba(11,12,18,.92) 0%, rgba(11,12,18,.25) 42%, rgba(11,12,18,0) 62%)}
+.capa figcaption{position:absolute;left:20px;right:20px;bottom:18px;z-index:1}
+.capa figcaption span{display:block;margin-top:6px;font-size:15px;color:var(--areia-2)}
+.dia{display:block;text-align:center;font-size:12.5px;color:var(--areia-3);margin:0 0 18px -24px}
+/* destaques (stories) */
+.destaques{display:flex;gap:14px;overflow-x:auto;scrollbar-width:none;margin:0 0 26px -24px;padding:2px 2px 4px;scroll-snap-type:x proximity}
+.destaques::-webkit-scrollbar{display:none}
+.dest{flex:none;width:78px;text-align:center;scroll-snap-align:start}
+.dest .anel{display:block;width:72px;height:72px;margin:0 auto 6px;border-radius:50%;padding:3px;background:conic-gradient(from 200deg,#F2A412,#F8A436,#FFD27A,#F2A412)}
+.dest img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid var(--noite)}
+.dest span{font-size:12.5px;color:var(--areia-2);white-space:nowrap}
+.avatar.anel{background:conic-gradient(from 200deg,#F2A412,#FFD27A,#F2A412);padding:2.5px;box-shadow:none}
+.avatar.anel>span{width:100%;height:100%;border-radius:50%;background:#16120A;display:grid;place-items:center}
+
+/* tela cheia de pista */
+.sangria{margin-left:calc(-1 * var(--padL));margin-right:calc(-1 * var(--padR));margin-bottom:12px}
+.telao{position:relative;overflow:hidden;aspect-ratio:9/14;background:#120E08;border-radius:24px;transform:scale(.88)}
+.telao video{width:100%;height:100%;object-fit:cover;display:block}
+@supports (animation-timeline: view()){
+  .telao{animation:abre linear both;animation-timeline:view();animation-range:entry 10% cover 42%}
+  @keyframes abre{to{transform:scale(1);border-radius:0}}
+}
+.rolo{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 var(--padR) 0 var(--padL);margin-bottom:26px}
+.rolo::-webkit-scrollbar{display:none}
+.rolo img{flex:none;width:78%;max-width:420px;aspect-ratio:4/5;object-fit:cover;border-radius:18px;scroll-snap-align:center}
+
+/* visor de stories */
+.visor{position:fixed;inset:0;z-index:20;background:#000;display:flex;align-items:center;justify-content:center}
+.visor[hidden]{display:none}
+.visor .quadro{position:relative;width:min(100vw,calc(100dvh * 9 / 16));height:100dvh;background:#000}
+.visor .quadro img,.visor .quadro video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.visor .barras{position:absolute;left:10px;right:10px;top:calc(10px + env(safe-area-inset-top,0px));display:flex;gap:4px;z-index:2}
+.visor .barras i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.3);overflow:hidden}
+.visor .barras i b{display:block;height:100%;width:100%;background:#fff;transform-origin:left;transform:scaleX(0)}
+.visor .rot{position:absolute;left:14px;top:calc(22px + env(safe-area-inset-top,0px));z-index:2;display:flex;align-items:center;gap:10px;font-weight:600;font-size:14.5px;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.visor .rot img{position:static;width:30px;height:30px;border-radius:50%;object-fit:cover}
+.visor .x{position:absolute;right:max(8px,env(safe-area-inset-right,0px));top:calc(18px + env(safe-area-inset-top,0px));z-index:3;width:44px;height:44px;display:grid;place-items:center}
+.visor .x svg{width:22px;height:22px;stroke:#fff}
+.visor .toque{position:absolute;top:0;bottom:0;width:40%;z-index:1}
+.visor .toque.esq{left:0}.visor .toque.dir{right:0;width:60%}
+.oculto{display:none}
+:focus-visible{outline:2px solid var(--ambar);outline-offset:3px;border-radius:8px}
+
+@media (min-width:600px){.sangria{margin-left:0;margin-right:0}.rolo{padding:0}}
+@media (prefers-reduced-motion: reduce){
+  .telao{animation:none;transform:none}
+  .js .msg .bolha,.js .msg .alvo,.js .passo{filter:none;transform:none}
+  .js .msg.vista .bolha,.js .msg.vista .alvo,.js .roteiro.vista .passo{transition:opacity .2s linear}
+  .digitando i{animation:none}
+  .luz{animation:none;opacity:.6}
+}
+</style>
+</head>
+<body>
+<div class="luz" aria-hidden="true"></div>
+
+<header class="topo">
+  <div class="topo-in">
+    <button class="avatar anel" type="button" data-story="0" aria-label="Ver os palcos do Alude"><span><img src="img/icon-cor.png" alt=""></span></button>
+    <div class="quem"><b>Alude</b><span><i></i>online agora</span></div>
+    <span class="som-topo" id="somTopo">tocando Magnetic</span>
+  </div>
+</header>
+
+<main class="conversa" id="conversa">
+  <div class="fio" aria-hidden="true"><i></i><i></i><i></i></div>
+
+  <figure class="capa" id="capa">
+    <img class="poster" src="img/sorriso.webp" alt="Alude sorrindo, em fundo amarelo">
+    <figcaption><img class="logo" src="img/logo-cor.png" alt="Alude"><span>DJ e produtor, Rio de Janeiro. House alegre, cantado, pra todo mundo dançar e se emocionar.</span></figcaption>
+  </figure>
+  <ul class="perfil" aria-label="Sobre o Alude">
+    <li><b>500 mil+</b><span>plays no Spotify</span></li>
+    <li><b>100+</b><span>festas e clubes</span></li>
+    <li><b>6</b><span>estados</span></li>
+  </ul>
+  <nav class="destaques" aria-label="Destaques">
+    <button class="dest" type="button" data-story="0"><span class="anel"><img src="img/n/show9-t.webp" alt=""></span><span>Palcos</span></button>
+    <button class="dest" type="button" data-story="1"><span class="anel"><img src="img/n/dedge214-t.webp" alt=""></span><span>D-Edge</span></button>
+    <button class="dest" type="button" data-story="2"><span class="anel"><img src="img/n/show3-t.webp" alt=""></span><span>Sol</span></button>
+    <button class="dest" type="button" data-story="3"><span class="anel"><img src="img/n/ext7-t.webp" alt=""></span><span>Bastidor</span></button>
+    <button class="dest" type="button" data-story="4"><span class="anel"><img src="img/n/ext5-t.webp" alt=""></span><span>Rio</span></button>
+  </nav>
+  <span class="dia">Conversa sobre o casamento de Lívia e Luan</span>
+
+  <div class="msg" data-delay="700">
+    <span class="digitando" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="bolha">
+      <p class="grande">Lívia, Luan, montei a festa de vocês.</p>
+      <p class="dim">Vai descendo com calma que eu mostro tudo por aqui.</p>
+    </div>
+  </div>
+
+  <div class="msg">
+    <span class="digitando" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="bolha">
+      <p>Prazer, eu sou Alude! Sou DJ há mais de 10 anos, explodindo as pistas das melhores festas e clubes do Brasil, com passagens por São Paulo, Vitória, Juiz de Fora, Porto Alegre e até no Chile.</p>
+      <p style="margin-top:10px">Minha escola são as pistas dos clubs e das festas grandes, e é isso que eu levo pro casamento de vocês: o mesmo show dos palcos grandes, do jeito que a família toda curte.</p>
+      <p style="margin-top:10px">Também sou produtor musical, com a minha música The Lion Sleeps Tonight tendo acabado de bater a marca de meio milhão de plays no Spotify.</p>
+      <p class="dim" style="margin-top:10px">Vocês não estão contratando alguém pra soltar música. Estão trazendo um show pra sua festa.</p>
+      <div class="links"><a class="anexo" href="https://www.aludemusic.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>aludemusic.com<small>Site oficial</small></span></a><a class="anexo" href="https://www.instagram.com/aludemusic/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg><span>@aludemusic<small>Instagram</small></span></a><a class="anexo" href="https://open.spotify.com/artist/0y1hTVsxI6ZHval2nbIZJH" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M7.5 9.5c3-1 6.5-.7 9 .8M8 12.6c2.5-.7 5.2-.4 7.3.8M8.6 15.5c2-.5 3.9-.3 5.6.6" stroke-linecap="round"/></svg><span>Alude no Spotify<small>As minhas músicas</small></span></a></div>
+    </div>
+  </div>
+
+  <div class="msg">
+    <span class="digitando" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="bolha">
+      <p>O que vem junto:</p>
+      <ul class="vem">
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg></span><span><b>Pista lida em tempo real</b>Linha de som que acompanha a vibe do público: cada música escolhida na hora, olhando pra quem está dançando e principalmente pra quem ainda não está.</span></li>
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg></span><span><b>Repertório feito junto com vocês</b>Montamos uma lista do que não pode faltar e outra do que não pode tocar de jeito nenhum.</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="msg">
+    <span class="digitando" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="bolha">
+      <p>Agora deixa eu ver se entendi direito a festa de vocês:</p>
+      <ul class="entendi">
+        <li><b>Quando</b><span>Sábado, agosto de 2027</span></li>
+        <li><b>Onde</b><span>Pousada Água Cristalina, Cachoeiras de Macacu</span></li>
+        <li><b>Quantos</b><span>200 convidados</span></li>
+        <li><b>Duração</b><span>Cerimônia às 16h30 e mais 5 horas de festa</span></li>
+        <li><b>Banda</b><span>Bigode Serrano</span></li>
+        <li><b>O gosto</b><span>Ela no funk e no hip-hop, ele no samba e no pagode, os dois na nova música brasileira</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="respostas" id="respAcertou">
+    <button class="chip" type="button" data-resposta="Acertou em tudo">Acertou em tudo</button>
+    <button class="chip" type="button" data-resposta="Quase, te falo um detalhe">Quase</button>
+  </div>
+
+  <div class="msg">
+    <span class="digitando" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="bolha"><p>É assim que fica quando a pista encaixa:</p></div>
+  </div>
+  <div class="sangria"><div class="telao"><video src="vid/pista.mp4" poster="vid/pista.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Alude no palco com a pista cheia dançando"></video></div></div>
+  <div class="rolo sangria" aria-label="Fotos de palco">
+    <img src="img/n/show1-r.webp" alt="Alude de punho erguido, comemorando no palco" loading="lazy">
+    <img src="img/n/dedge79-r.webp" alt="Pista lotada do D-Edge com os braços pra cima" loading="lazy">
+    <img src="img/n/show3-r.webp" alt="Alude de braços abertos ao lado da bandeira da Sol da Meia Noite" loading="lazy">
+    <img src="img/n/show23-r.webp" alt="Alude apontando pro alto atrás dos equipamentos" loading="lazy">
+    <img src="img/n/dedge545-r.webp" alt="Palco do D-Edge visto do meio da pista" loading="lazy">
+    <img src="img/n/show6-r.webp" alt="Alude de óculos escuros, com o braço erguido pra pista" loading="lazy">
+  </div>
+
+  <div class="msg">
+    <span class="digitando" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="bolha">
+      <p>Ah! Escuta essa música! É uma das minhas músicas preferidas de 2026! Curtem?</p>
+      <div class="audio" style="margin-top:14px">
+        <button class="play" id="play" type="button" aria-label="Tocar Magnetic">
+          <svg viewBox="0 0 24 24" id="icoPlay"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+        <div style="flex:1;min-width:0">
+          <div class="onda" id="onda" aria-hidden="true"></div>
+          <small id="tempo">Bausa, Magnetic · 1:13</small>
+        </div>
+      </div>
+      <span class="reacao" id="reacao" aria-live="polite"></span>
+    </div>
+  </div>
+  <div class="respostas emojis" id="emojis" aria-label="Reagir à música">
+    <button class="chip emo" type="button" data-emo="😍" aria-label="Amei">😍</button>
+    <button class="chip emo" type="button" data-emo="🔥" aria-label="Pegando fogo">🔥</button>
+    <button class="chip emo" type="button" data-emo="💃" aria-label="Deu vontade de dançar">💃</button>
+    <button class="chip emo" type="button" data-emo="🙌" aria-label="Demais">🙌</button>
+    <button class="chip emo" type="button" data-emo="🤔" aria-label="Não sei">🤔</button>
+  </div>
+
+  <div class="msg">
+    <span class="digitando" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="bolha">
+      <p>Como funciona:</p>
+      <p class="dim">Eu leio a pista e vou ajustando na hora. O pagode fica com a banda, e o funk e o hip-hop com um DJ parceiro que é especialista no assunto. Assim cada momento tem quem entende do assunto.</p>
+      <p class="dim">Som e luz ficam sempre com o contratante, seguindo este rider:</p>
+      <a class="anexo" href="https://drive.google.com/file/d/1R-k9Ir1AJkrKf5LO7t_0oTefi0O6NAu6/view" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+        <span>Rider técnico do Alude<small>PDF</small></span>
+      </a>
+      <p class="dim" style="margin-top:10px;font-size:13.5px">* LED, efeitos e hospitalidade podem ser negociados conforme o porte de cada evento.</p>
+    </div>
+  </div>
+
+  <div class="msg preco" id="msgPreco">
+    <span class="digitando" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="bolha">
+      <p>Agora o valor. A festa toda, da cerimônia à última música, comigo e com o DJ auxiliar, já com o deslocamento e a edição da música dos padrinhos:</p>
+      <p class="valor">R$ 5.900</p>
+      <p class="parc">ou <b id="parcPreco">8x de R$ 737,50</b> sem juros no cartão</p>
+    </div>
+  </div>
+
+  <div class="msg">
+    <span class="digitando" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="bolha"><p>Esses dois já estão incluídos. Quer somar mais algum?</p></div>
+  </div>
+  <div class="extras" id="extras">
+    <button class="extra fixo" type="button" aria-pressed="true" aria-disabled="true" data-valor="0" data-fixo="1">
+      <span class="marca"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg></span>
+      <span class="txt"><b>Deslocamento</b><small>Combustível e pedágios, ida e volta</small></span>
+      <em><s>R$ 350</s>Incluído</em>
+    </button>
+    <button class="extra fixo" type="button" aria-pressed="true" aria-disabled="true" data-valor="0" data-fixo="1">
+      <span class="marca"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg></span>
+      <span class="txt"><b>Edição da música dos padrinhos</b><small>Tiro os gritos e estendo no tempo da entrada</small></span>
+      <em><s>R$ 350</s>Incluída</em>
+    </button>
+    <button class="extra" type="button" aria-pressed="false" data-valor="250">
+      <span class="marca"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg></span>
+      <span class="txt"><b>Playlist da festa no Spotify</b><small>Pros convidados ouvirem antes e depois</small></span>
+      <em>+ R$ 250</em>
+    </button>
+    <button class="extra" type="button" aria-pressed="false" data-valor="1200">
+      <span class="marca"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg></span>
+      <span class="txt"><b>After</b><small>Mais uma hora de pista pros inimigos do fim</small></span>
+      <em>+ R$ 1.200</em>
+    </button>
+  </div>
+
+  <div class="msg">
+    <span class="digitando" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="bolha"><p>E como fica melhor pra vocês pagarem?</p></div>
+  </div>
+  <div class="extras pagto" id="pagto" role="radiogroup" aria-label="Forma de pagamento">
+    <button class="extra" type="button" role="radio" aria-checked="true" aria-pressed="true" data-pag="cartao">
+      <span class="marca"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg></span>
+      <span class="txt"><i class="selo">Mais prático</i><b>Cartão em até 8x sem juros</b><small>Passa uma vez e pronto. Nada pra lembrar até o dia.</small></span>
+      <em id="pCartao"><small>8x de</small>R$ 737,50</em>
+    </button>
+    <button class="extra" type="button" role="radio" aria-checked="false" aria-pressed="false" data-pag="partes">
+      <span class="marca"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg></span>
+      <span class="txt"><b>Pix em 3 partes</b><small>30% pra reservar a data, 30% em uma data intermediária que a gente combina e 40% até 10 dias antes</small></span>
+      <em id="pPartes">3 Pix</em>
+    </button>
+    <button class="extra" type="button" role="radio" aria-checked="false" aria-pressed="false" data-pag="pix">
+      <span class="marca"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg></span>
+      <span class="txt"><b>Pix à vista</b><small>Tudo de uma vez, com 15% de desconto</small></span>
+      <em id="pPix">R$ 5.015</em>
+    </button>
+  </div>
+
+  <div class="msg">
+    <span class="digitando" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="bolha"><p>Seguro o sábado de vocês até <b>15 de novembro</b>. Depois disso a data volta pra agenda.</p></div>
+  </div>
+
+  <div class="msg">
+    <span class="digitando" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="bolha" style="width:92%">
+      <p style="margin-bottom:4px">Antes que vocês perguntem:</p>
+      <details><summary>Vocês levam equipamento?</summary><p>Não. Som e luz ficam sempre com o contratante, seguindo o rider. Assim vocês escolhem o fornecedor que preferirem.</p></details>
+      <details><summary>Posso pedir música?</summary><p>Pode e deve. A gente monta junto uma lista do que não pode faltar e outra do que não pode tocar de jeito nenhum.</p></details>
+      <details><summary>E se a banda atrasar?</summary><p>A pista não para. Eu seguro o tempo que precisar até a banda entrar.</p></details>
+    </div>
+  </div>
+
+  <div class="msg">
+    <span class="digitando" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="bolha">
+      <p>E se quiserem me conhecer melhor, passa lá no site, no Instagram e no Spotify. Tem muito mais show, música e bastidor:</p>
+      <a class="anexo" href="https://www.aludemusic.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>aludemusic.com<small>Site oficial</small></span></a>
+      <a class="anexo" href="https://www.instagram.com/aludemusic/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg><span>@aludemusic<small>Instagram</small></span></a>
+      <a class="anexo" href="https://open.spotify.com/artist/0y1hTVsxI6ZHval2nbIZJH" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M7.5 9.5c3-1 6.5-.7 9 .8M8 12.6c2.5-.7 5.2-.4 7.3.8M8.6 15.5c2-.5 3.9-.3 5.6.6" stroke-linecap="round"/></svg><span>Alude no Spotify<small>As minhas músicas</small></span></a>
+    </div>
+  </div>
+
+  <div id="fim"></div>
+</main>
+
+<div class="barra" id="barra" role="region" aria-label="Fechar a data">
+  <div class="barra-in">
+    <div class="tot"><small id="totSub">8x de R$ 737,50 sem juros</small><b id="total">R$ 5.900</b></div>
+    <button class="fechar" id="fechar" type="button">Fechar a data</button>
+  </div>
+</div>
+<div class="festa" id="festa" aria-hidden="true"></div>
+<div class="visor" id="visor" hidden role="dialog" aria-label="Destaques do Alude">
+  <div class="quadro" id="quadro">
+    <div class="barras" id="barras"></div>
+    <div class="rot"><img src="img/icon-cor.png" alt=""><span id="rotTxt"></span></div>
+    <button class="x" id="fecharVisor" type="button" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <button class="toque esq" type="button" aria-label="Anterior"></button>
+    <button class="toque dir" type="button" aria-label="Próximo"></button>
+  </div>
+</div>
+
+<audio id="audio" src="magnetic.mp3" preload="none" loop></audio>
+
+<script>
+document.documentElement.classList.add('js');
+const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const brl = n => 'R$ ' + n.toLocaleString('pt-BR');
+
+/* fio da conversa acompanha a rolagem */
+const fio = document.querySelectorAll('.fio i');
+const conv = document.getElementById('conversa');
+let tick = false;
+function atualizaFio(){
+  const max = document.documentElement.scrollHeight - innerHeight;
+  const p = max > 0 ? Math.min(1, scrollY / max) : 0;
+  fio.forEach((el, i) => el.style.setProperty('--p', Math.max(0, p - i * .015)));
+  tick = false;
+}
+addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(atualizaFio); } }, { passive: true });
+atualizaFio();
+
+/* mensagens: digitando e depois a bolha */
+const fila = [];
+let ocupado = false;
+function proxima(){
+  if (ocupado || !fila.length) return;
+  ocupado = true;
+  const m = fila.shift();
+  if (reduz) { m.classList.add('vista'); aoVer(m); ocupado = false; return proxima(); }
+  m.classList.add('escrevendo');
+  setTimeout(() => {
+    m.classList.remove('escrevendo');
+    m.classList.add('vista');
+    aoVer(m);
+    setTimeout(() => { ocupado = false; proxima(); }, 120);
+  }, +(m.dataset.delay || 650));
+}
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { io.unobserve(e.target); fila.push(e.target); proxima(); }
+}), { rootMargin: '0px 0px -12% 0px' });
+document.querySelectorAll('.msg').forEach(m => io.observe(m));
+
+function aoVer(m){
+  m.querySelectorAll('[data-conta]').forEach(conta);
+  if (m.querySelector('.audio')) document.getElementById('barra').classList.add('on');
+}
+function conta(el){
+  const alvo = +el.dataset.conta, suf = el.dataset.suf || '';
+  if (reduz) { el.textContent = alvo.toLocaleString('pt-BR') + suf; return; }
+  const t0 = performance.now(), dur = 1100;
+  (function f(t){
+    const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+    el.textContent = Math.round(alvo * e).toLocaleString('pt-BR') + suf;
+    if (k < 1) requestAnimationFrame(f);
+  })(t0);
+}
+
+/* resposta rápida: vira bolha do casal */
+document.querySelectorAll('#respAcertou .chip').forEach(b => b.addEventListener('click', () => {
+  const box = document.getElementById('respAcertou');
+  const d = document.createElement('div');
+  d.className = 'msg eu vista';
+  d.innerHTML = '<div class="bolha"></div>';
+  d.firstChild.textContent = b.dataset.resposta;
+  box.replaceWith(d);
+}));
+
+/* áudio com forma de onda real */
+const picos = [0.16,0.3,0.8,0.81,0.75,0.85,0.89,0.71,0.8,0.73,0.84,0.89,0.81,0.88,0.88,0.93,0.87,0.78,0.84,1.0,0.91,0.93,0.87,0.96,0.97,0.88,0.93,0.92,0.83,0.95,0.77,0.99,0.95,0.87,0.86,0.9,0.89,0.85,0.73,0.75,0.8,0.79,0.54,0.48];
+const onda = document.getElementById('onda');
+onda.innerHTML = picos.map(p => `<i style="height:${Math.max(14, p * 100)}%"></i>`).join('');
+const barras = onda.querySelectorAll('i');
+const audio = document.getElementById('audio'), play = document.getElementById('play');
+const ico = document.getElementById('icoPlay'), tempo = document.getElementById('tempo'), somTopo = document.getElementById('somTopo');
+const fmt = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+play.addEventListener('click', () => {
+  if (audio.paused) {
+    audio.volume = 0; audio.play();
+    const t0 = performance.now();
+    (function sobe(t){ audio.volume = Math.min(.8, (t - t0) / 1200 * .8); if (audio.volume < .8 && !audio.paused) requestAnimationFrame(sobe); })(t0);
+  } else audio.pause();
+});
+audio.addEventListener('play', () => { ico.innerHTML = '<path d="M7 5h4v14H7zM13 5h4v14h-4z"/>'; play.setAttribute('aria-label', 'Pausar Magnetic'); somTopo.classList.add('on'); });
+audio.addEventListener('pause', () => { ico.innerHTML = '<path d="M8 5v14l11-7z"/>'; play.setAttribute('aria-label', 'Tocar Magnetic'); somTopo.classList.remove('on'); });
+audio.addEventListener('timeupdate', () => {
+  const k = audio.currentTime / (audio.duration || 73.5);
+  const n = Math.floor(k * barras.length);
+  barras.forEach((b, i) => b.classList.toggle('tocou', i < n));
+  tempo.textContent = 'Bausa, Magnetic · ' + fmt(audio.currentTime) + ' / ' + fmt(audio.duration || 73.5);
+});
+
+/* extras somam no total */
+const base = 5900, totalEl = document.getElementById('total');
+const fixo = [...document.querySelectorAll('#extras .extra[data-fixo]')].reduce((s, x) => s + +x.dataset.valor, 0);
+let atual = base + fixo;
+function anima(de, para){
+  if (reduz) { totalEl.textContent = brl(para); return; }
+  const t0 = performance.now(), dur = 420;
+  (function f(t){ const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+    totalEl.textContent = brl(Math.round(de + (para - de) * e)); if (k < 1) requestAnimationFrame(f); })(t0);
+}
+const brl2 = n => 'R$ ' + n.toLocaleString('pt-BR', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
+let pag = 'cartao', soma = base;
+function recalcula(){
+  soma = base + [...document.querySelectorAll('#extras .extra[aria-pressed="true"]')].reduce((s, x) => s + +x.dataset.valor, 0);
+  const parcela = brl2(Math.round(soma / 8 * 100) / 100), avista = Math.round(soma * .85);
+  document.getElementById('pCartao').innerHTML = '<small>8x de</small>' + parcela;
+  document.getElementById('pPix').textContent = brl(avista);
+  document.getElementById('parcPreco').textContent = '8x de ' + brl2(Math.round((base + fixo) / 8 * 100) / 100);
+  const sub = { cartao: '8x de ' + parcela + ' sem juros', partes: 'Pix em 3 partes, 30% pra reservar', pix: 'Pix à vista, 15% de desconto' };
+  document.getElementById('totSub').textContent = sub[pag];
+  const novo = pag === 'pix' ? avista : soma;
+  anima(atual, novo); atual = novo;
+}
+document.querySelectorAll('#extras .extra:not([data-fixo])').forEach(b => b.addEventListener('click', () => {
+  b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+  recalcula();
+}));
+document.querySelectorAll('#pagto .extra').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('#pagto .extra').forEach(x => { const on = x === b; x.setAttribute('aria-pressed', on); x.setAttribute('aria-checked', on); });
+  pag = b.dataset.pag; recalcula();
+}));
+
+/* reação na música */
+document.querySelectorAll('#emojis .emo').forEach(b => b.addEventListener('click', () => {
+  const r = document.getElementById('reacao');
+  r.textContent = b.dataset.emo; r.classList.add('on');
+  if (!reduz) r.animate([{ transform: 'scale(.4)', opacity: 0 }, { transform: 'scale(1.15)', opacity: 1, offset: .6 }, { transform: 'scale(1)' }], { duration: 380, easing: 'cubic-bezier(.23,1,.32,1)' });
+  const box = document.getElementById('emojis');
+  const ele = document.createElement('div'); ele.className = 'msg'; ele.dataset.delay = 900;
+  const txt = b.dataset.emo === '🤔' ? 'Tranquilo! A gente acha o som de vocês juntos.' : 'Sabia! Vocês têm bom gosto.';
+  ele.innerHTML = '<span class="digitando" aria-hidden="true"><i></i><i></i><i></i></span><div class="bolha"><p></p></div>';
+  ele.querySelector('p').textContent = txt;
+  box.replaceWith(ele);
+  fila.push(ele); proxima();
+}));
+
+/* aceite */
+document.getElementById('fechar').addEventListener('click', e => {
+  const btn = e.currentTarget; if (btn.disabled) return;
+  btn.disabled = true; btn.textContent = 'Aceita';
+  document.querySelectorAll('.msg:not(.vista)').forEach(m => { io.unobserve(m); m.classList.remove('escrevendo'); m.classList.add('vista'); });
+  fila.length = 0; ocupado = false;
+  const fim = document.getElementById('fim');
+  const extras = [...document.querySelectorAll('#extras .extra[aria-pressed="true"]:not([data-fixo]) b')].map(x => x.textContent);
+  const forma = { cartao: ' em 8x no cartão', partes: ' em 3 Pix', pix: ' no Pix à vista' }[pag];
+  const eu = document.createElement('div'); eu.className = 'msg eu vista';
+  eu.innerHTML = '<div class="bolha"></div>';
+  eu.firstChild.textContent = 'Fechado! ' + brl(atual) + forma + (extras.length ? ', com ' + extras.map(x => x[0].toLowerCase() + x.slice(1)).join(' e ') : '') + '.';
+  fim.before(eu);
+  const ele = document.createElement('div'); ele.className = 'msg'; ele.dataset.delay = 1100;
+  ele.innerHTML = '<span class="digitando" aria-hidden="true"><i></i><i></i><i></i></span><div class="bolha"><p class="grande">Que alegria.</p><p class="dim">Agora eu preparo o contrato com tudo o que a gente combinou aqui e mando pra vocês assinarem. Assinou, sai o pagamento e a data fica de vocês.</p><a class="fechar wa" target="_blank" rel="noopener">Me avisa no WhatsApp</a></div>';
+  ele.querySelector('.wa').href = 'https://wa.me/5521999978590?text=' + encodeURIComponent('Oi, Alude! Aqui é do casamento da Lívia e do Luan. ' + eu.firstChild.textContent + ' Pode preparar o contrato.');
+  fim.before(ele);
+  eu.scrollIntoView({ behavior: reduz ? 'auto' : 'smooth', block: 'center' });
+  fila.push(ele); proxima();
+  if (!reduz) serpentinas();
+});
+function serpentinas(){
+  const box = document.getElementById('festa');
+  for (let i = 0; i < 26; i++) {
+    const s = document.createElement('i'); s.innerHTML = '<b></b><b></b><b></b>';
+    s.style.left = (40 + Math.random() * 20) + '%';
+    box.appendChild(s);
+    const dx = (Math.random() - .5) * innerWidth * .9, dy = -(innerHeight * (.45 + Math.random() * .4)), rot = (Math.random() - .5) * 720;
+    s.animate([
+      { opacity: 1, transform: 'translate(0,0) rotate(0deg) scale(.6)' },
+      { opacity: 1, transform: `translate(${dx * .7}px,${dy}px) rotate(${rot * .6}deg) scale(1)`, offset: .55 },
+      { opacity: 0, transform: `translate(${dx}px,${dy * .55}px) rotate(${rot}deg) scale(.9)` }
+    ], { duration: 1600 + Math.random() * 700, easing: 'cubic-bezier(.23,1,.32,1)', fill: 'forwards' }).onfinish = () => s.remove();
+  }
+}
+
+/* stories */
+const STORIES = [
+  { nome: 'Palcos', itens: ['img/n/show9-st.webp','img/n/show1-st.webp','img/n/show23-st.webp','img/n/show55-st.webp'] },
+  { nome: 'D-Edge', itens: ['img/n/dedge214-st.webp','img/n/dedge79-st.webp','img/n/dedge545-st.webp'] },
+  { nome: 'Sol da Meia Noite', itens: ['vid/abertura.mp4','img/n/show3-st.webp','img/n/show6-st.webp'] },
+  { nome: 'Bastidor', itens: ['img/n/ext7-st.webp'] },
+  { nome: 'Rio', itens: ['img/n/ext5-st.webp'] }
+];
+const visor = document.getElementById('visor'), quadro = document.getElementById('quadro'), barrasEl = document.getElementById('barras');
+let sg = 0, si = 0, timer = null, anim = null;
+function mostra(){
+  clearTimeout(timer); anim && anim.cancel();
+  quadro.querySelectorAll('.midia-s').forEach(n => n.remove());
+  const st = STORIES[sg], src = st.itens[si];
+  document.getElementById('rotTxt').textContent = st.nome;
+  barrasEl.innerHTML = st.itens.map((_, k) => `<i><b style="transform:scaleX(${k < si ? 1 : 0})"></b></i>`).join('');
+  let el, dur = 4200;
+  if (src.endsWith('.mp4')) { el = document.createElement('video'); el.src = src; el.muted = true; el.playsInline = true; el.autoplay = true; dur = 9000; }
+  else { el = document.createElement('img'); el.src = src; el.alt = ''; }
+  el.className = 'midia-s'; quadro.prepend(el);
+  const bar = barrasEl.children[si].firstChild;
+  anim = bar.animate([{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }], { duration: dur, easing: 'linear', fill: 'forwards' });
+  timer = setTimeout(avanca, dur);
+}
+function avanca(){ const st = STORIES[sg]; if (si < st.itens.length - 1) si++; else if (sg < STORIES.length - 1) { sg++; si = 0; } else return fecha(); mostra(); }
+function volta(){ if (si > 0) si--; else if (sg > 0) { sg--; si = STORIES[sg].itens.length - 1; } mostra(); }
+function abre(g){ sg = g; si = 0; visor.hidden = false; document.body.style.overflow = 'hidden'; mostra(); }
+function fecha(){ clearTimeout(timer); anim && anim.cancel(); visor.hidden = true; document.body.style.overflow = ''; quadro.querySelectorAll('.midia-s').forEach(n => n.remove()); }
+document.querySelectorAll('[data-story]').forEach(b => b.addEventListener('click', () => abre(+b.dataset.story)));
+quadro.querySelector('.toque.dir').addEventListener('click', avanca);
+quadro.querySelector('.toque.esq').addEventListener('click', volta);
+document.getElementById('fecharVisor').addEventListener('click', fecha);
+addEventListener('keydown', e => { if (visor.hidden) return; if (e.key === 'Escape') fecha(); if (e.key === 'ArrowRight') avanca(); if (e.key === 'ArrowLeft') volta(); });
+</script>
+</body>
+</html>
